@@ -1,0 +1,61 @@
+Error: MONGODB_URI is not configured. Add your MongoDB connection string to .env.local.
+    at getClientPromise (src\lib\mongodb.ts:13:11)
+    at getDatabase (src\lib\mongodb.ts:43:24)
+    at GET (src\app\api\overview\route.ts:20:33)
+  11 |   const uri = process.env.MONGODB_URI?.trim();
+  12 |   if (!uri) {
+> 13 |     throw new Error(
+     |           ^
+  14 |       "MONGODB_URI is not configured. Add your MongoDB connection string to .env.local.",
+  15 |     );
+  16 |   }
+Error: MONGODB_URI is not configured. Add your MongoDB connection string to .env.local.
+    at getClientPromise (src\lib\mongodb.ts:13:11)
+    at getDatabase (src\lib\mongodb.ts:43:24)
+    at GET (src\app\api\overview\route.ts:20:33)
+  11 |   const uri = process.env.MONGODB_URI?.trim();
+  12 |   if (!uri) {
+> 13 |     throw new Error(
+     |           ^
+  14 |       "MONGODB_URI is not configured. Add your MongoDB connection string to .env.local.",
+  15 |     );
+  16 |   }
+Error: MONGODB_URI is not configured. Add your MongoDB connection string to .env.local.
+    at getClientPromise (src\lib\mongodb.ts:13:11)
+    at getDatabase (src\lib\mongodb.ts:43:24)
+    at GET (src\app\api\overview\route.ts:20:33)
+  11 |   const uri = process.env.MONGODB_URI?.trim();
+  12 |   if (!uri) {
+> 13 |     throw new Error(
+     |           ^
+  14 |       "MONGODB_URI is not configured. Add your MongoDB connection string to .env.local.",
+  15 |     );
+  16 |   }
+MongoServerError: bad auth : authentication failed
+    at ignore-listed frames {
+  errorLabelSet: Set(2) { 'HandshakeError', 'ResetPool' },
+  errorResponse: {
+    ok: 0,
+    errmsg: 'bad auth : authentication failed',
+    code: 8000,
+    codeName: 'AtlasError'
+  },
+  ok: 0,
+  code: 8000,
+  codeName: 'AtlasError',
+  connectionGeneration: 0
+}
+MongoServerError: bad auth : authentication failed
+    at ignore-listed frames {
+  errorLabelSet: Set(2) { 'HandshakeError', 'ResetPool' },
+  errorResponse: {
+    ok: 0,
+    errmsg: 'bad auth : authentication failed',
+    code: 8000,
+    codeName: 'AtlasError'
+  },
+  ok: 0,
+  code: 8000,
+  codeName: 'AtlasError',
+  connectionGeneration: 0
+}

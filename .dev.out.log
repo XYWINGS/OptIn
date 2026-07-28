@@ -1,0 +1,28 @@
+
+> optin-admin@1.0.0 dev
+> next dev
+
+▲ Next.js 16.2.11 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.2:3000
+✓ Ready in 805ms
+
+ GET / 200 in 514ms (next.js: 263ms, application-code: 250ms)
+ GET /api/overview 500 in 837ms (next.js: 379ms, application-code: 458ms)
+ GET /api/overview 500 in 146ms (next.js: 4ms, application-code: 142ms)
+ GET /api/overview 500 in 94ms (next.js: 4ms, application-code: 91ms)
+  Reload env: .env
+ GET / 200 in 80ms (next.js: 44ms, application-code: 36ms)
+  Reload env: .env
+ GET / 200 in 83ms (next.js: 43ms, application-code: 40ms)
+  Reload env: .env
+ GET / 200 in 115ms (next.js: 40ms, application-code: 75ms)
+ GET / 200 in 31ms (next.js: 4ms, application-code: 26ms)
+  Reload env: .env
+ GET / 200 in 74ms (next.js: 39ms, application-code: 34ms)
+ GET / 200 in 70ms (next.js: 41ms, application-code: 28ms)
+ GET / 200 in 148ms (next.js: 4ms, application-code: 144ms)
+ GET /api/overview 500 in 951ms (next.js: 66ms, application-code: 886ms)
+ GET / 200 in 79ms (next.js: 4ms, application-code: 75ms)
+ GET /api/overview 500 in 48ms (next.js: 3ms, application-code: 45ms)
+[?25h
